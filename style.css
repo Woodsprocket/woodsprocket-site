@@ -226,7 +226,7 @@ footer {
     text-align: center;
 }
 
-.footer-container p { font-size: 0.8rem; color: #444; }
+.footer-container p { font-size: 0.8rem; color: #a1a1a1; }
 
 /* MOBILE */
 @media (max-width: 768px) {
