@@ -8,6 +8,10 @@
 
 * { box-sizing: border-box; }
 
+/* Images carry width/height for layout; let CSS sizes win and keep the shape. */
+:where(img[width][height]) { width: auto; height: auto; max-width: 100%; }
+
+
 body {
     background-color: var(--bg);
     color: var(--text-primary);
