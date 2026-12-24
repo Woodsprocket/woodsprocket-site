@@ -131,6 +131,18 @@ main {
 
 .detail-item p { color: var(--text-secondary); }
 
+/* GAME CARDS (homepage and Apps page) */
+.app-row { gap: 48px; }
+.app-row .detail-item { min-width: 200px; text-align: center; }
+.app-row .detail-item p { font-size: 0.95rem; line-height: 1.5; margin: 0 auto 6px; max-width: 240px; }
+.all-ages { text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin: -30px 0 50px; }
+.contact-strip { text-align: center; padding: 40px 0 70px; color: var(--text-secondary); }
+.contact-strip a { color: var(--text-primary); }
+
+/* MORE FROM WOODSPROCKET (app pages) */
+.more-row { padding: 30px 0 0; gap: 40px; }
+.more-row .detail-item { text-align: center; min-width: 180px; }
+
 /* PROSE (Privacy Policy and other text-heavy pages) */
 .prose h1 {
     font-size: 2rem;

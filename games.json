@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Tumble Sort",
+    "link": "/apps/tumble-sort/",
+    "icon": "/apps/assets/web/tumble_sort_icon.webp",
+    "pitch": "Tilt to drop each falling item into the right bucket while learning new words."
+  },
+  {
+    "name": "Blaster Blitz",
+    "link": "/apps/blaster-blitz/",
+    "icon": "/apps/assets/web/blaster_blitz_icon.webp",
+    "pitch": "Tilt to steer a rocket, dodge obstacles and fly through the right answer in Math Mode."
+  },
+  {
+    "name": "Shade Shape",
+    "link": "/apps/shade-shape/",
+    "icon": "/apps/assets/web/shade_shape_icon.webp",
+    "pitch": "Match colorful 3D shapes to their shadows, then rotate them yourself on Hard."
+  },
+  {
+    "name": "Match & Batch",
+    "link": "/apps/match-batch/",
+    "icon": "/apps/assets/web/match_batch_icon.webp",
+    "pitch": "The classic memory game, four ways: Classic, Shuffle, Speed and Cluster."
+  }
+]
