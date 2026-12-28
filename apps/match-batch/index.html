@@ -6,7 +6,7 @@
     <title>Match & Batch | Woodsprocket Studios</title>
     <meta name="description" content="Match &amp; Batch is a free, ad-free iPhone memory game with four ways to play, from toddlers to grown-ups. No tracking, no data collected.">
     <link rel="canonical" href="https://woodsprocket.com/apps/match-batch/">
-    <link rel="stylesheet" href="/style.css?v=20261228">
+    <link rel="stylesheet" href="/style.css?v=20261228b">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -80,7 +80,7 @@
 
         <section style="max-width: 1000px; margin: 60px auto 0; padding: 0 20px; text-align: center;">
             <h2 style="border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 10px; text-align: left;">More from Woodsprocket</h2>
-            <div class="details-grid more-row" id="more-games" data-games="/games.json" data-current="/apps/match-batch/"></div>
+            <div class="details-grid more-row" id="more-games" data-games="/games.json?v=20261228b" data-current="/apps/match-batch/"></div>
         </section>
 
     </main>
@@ -100,7 +100,7 @@
             });
 
         // Fetch Safe Play Pledge
-        fetch('/pledge.html')
+        fetch('/pledge.html?v=20261228b')
             .then(response => response.text())
             .then(data => {
                 let pledgeContainer = document.getElementById('global-pledge');

@@ -137,7 +137,6 @@ main {
 /* Push the App Store badge to the bottom so badges line up across a row */
 .app-row .detail-item > a:last-child { margin-top: auto; }
 .app-row .detail-item p { font-size: 0.95rem; line-height: 1.5; margin: 0 auto 6px; max-width: 240px; }
-.all-ages { text-align: center; color: var(--text-secondary); font-size: 0.85rem; margin: -30px 0 50px; }
 .contact-strip { text-align: center; padding: 40px 0 70px; color: var(--text-secondary); }
 .contact-strip a { color: var(--text-primary); }
 
@@ -265,4 +264,17 @@ footer {
     }
     
     nav a { margin: 0; }
+}
+
+/* PLEDGE BOX ("Safe. Fun. Educational." on each app page)
+   Both columns share one height. The paragraph is the taller column, and the
+   bullet list stretches to match it and spaces its items evenly, so the first
+   and last bullets line up with the paragraph's first and last lines at any
+   width. On phones the columns stack, so the list keeps its normal spacing. */
+.pledge-grid { align-items: stretch; }
+.pledge-text { font-size: 1.2rem; line-height: 1.7; }
+.pledge-list { justify-content: space-between; gap: 8px; padding: 0.3rem 0; }
+@media (max-width: 768px) {
+    .pledge-text { font-size: 1.05rem; }
+    .pledge-list { justify-content: flex-start; gap: 16px; padding: 0; }
 }
