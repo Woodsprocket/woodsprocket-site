@@ -1,0 +1,51 @@
+# Publishes the site to GitHub Pages on every push to main.
+#
+# Before publishing, it stamps a version (the commit's short ID) onto the links
+# to the site's own stylesheet, scripts and shared pieces, so every visitor's
+# browser fetches the current files right after a change. Nobody has to bump a
+# version by hand.
+#
+# One-time setup: in the repository's Settings > Pages, set "Source" to
+# "GitHub Actions".
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stamp a version onto links to the site's own files
+        run: bash .github/scripts/stamp-version.sh "${GITHUB_SHA::7}"
+
+      - name: Copy the site, leaving out build-only files
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          cp -r . "$RUNNER_TEMP/site/"
+          rm -rf "$RUNNER_TEMP/site/.git" "$RUNNER_TEMP/site/.github" "$RUNNER_TEMP/site/_templates"
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
